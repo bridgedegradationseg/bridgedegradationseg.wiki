@@ -13,4 +13,4 @@
 * Quora answer for basic image preprocessing https://www.quora.com/What-are-some-ways-of-pre-procesing-images-before-applying-convolutional-neural-networks-for-the-task-of-image-classification
 
 ### Approaches
-* Paper that evaluates some fancy color preprocessing for Texture recognition with CNNs http://www.mdpi.com/2313-433X/3/3/33/htm
+* Paper that evaluates some fancy color preprocessing for texture recognition with CNNs http://www.mdpi.com/2313-433X/3/3/33/htm
