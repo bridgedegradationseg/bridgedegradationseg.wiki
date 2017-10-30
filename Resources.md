@@ -4,7 +4,10 @@
 
 * Brief introduction to different approaches of CNN used for segmentation https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4
 
+* CNN for segmentation over the year approaches https://meetshah1995.github.io/semantic-segmentation/deep-learning/pytorch/visdom/2017/06/01/semantic-segmentation-over-the-years.html
+
 * CNN Stanford docs http://cs231n.github.io/convolutional-networks/
+
 
 ### Image preprocessing
 
