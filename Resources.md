@@ -8,6 +8,8 @@
 
 * CNN Stanford docs http://cs231n.github.io/convolutional-networks/
 
+* Another wrap-up of CNN for segmentation approaches over the years http://blog.qure.ai/notes/semantic-segmentation-deep-learning-review
+
 
 ### Image preprocessing
 
