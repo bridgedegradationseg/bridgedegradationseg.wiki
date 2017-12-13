@@ -19,3 +19,6 @@
 
 ### Approaches
 * Paper that evaluates some fancy color preprocessing for texture recognition with CNNs http://www.mdpi.com/2313-433X/3/3/33/htm
+
+### GPU Resources
+* https://cloud.google.com/compute/docs/gpus/add-gpus#install-driver-script
