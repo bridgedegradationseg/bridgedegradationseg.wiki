@@ -1,9 +1,9 @@
 # Bridge Degradation Segmentation
 
-Experiment ideas:
+### Experiment ideas:
 
--black out non deck
--treat non-damage as ignored class (label -1)
--adjust learning rate
--class weights
+* black out non deck
+* treat non-damage as ignored class (label -1)
+* adjust learning rate
+* class weights
 
