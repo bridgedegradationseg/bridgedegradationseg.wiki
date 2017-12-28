@@ -7,3 +7,5 @@
 * adjust learning rate
 * class weights
 
+*use full dataset
+
