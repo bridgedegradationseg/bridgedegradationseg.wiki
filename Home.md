@@ -6,6 +6,7 @@
 * treat non-damage as ignored class (label -1)
 * adjust learning rate
 * class weights
+* data augmentation
 
 
 * (use full dataset)
