@@ -2,12 +2,13 @@
 
 ### Experiment ideas:
 
-* black out non deck
+* (x) black out non deck
 * treat non-damage as ignored class (label -1)
 * adjust learning rate
-* class weights
+* (x) class weights
 * data augmentation
 * post processing (for example remove tiny reebar exposure without delamination around it)
+* different metrics
 
 
 * (use full dataset)
