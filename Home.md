@@ -7,6 +7,7 @@
 * adjust learning rate
 * class weights
 * data augmentation
+* post processing (for example remove tiny reebar exposure without delamination around it)
 
 
 * (use full dataset)
