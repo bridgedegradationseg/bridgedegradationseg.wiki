@@ -6,7 +6,7 @@
 * treat non-damage as ignored class (label -1)
 * adjust learning rate
 * (x) class weights
-* data augmentation
+* (x) data augmentation
 * post processing (for example remove tiny reebar exposure without delamination around it)
 * different metrics
 
