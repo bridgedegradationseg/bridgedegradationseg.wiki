@@ -3,6 +3,7 @@
 ### Experiment ideas:
 
 * (x) black out non deck
+* batch normalization
 * treat non-damage as ignored class (label -1)
 * adjust learning rate
 * (x) class weights
